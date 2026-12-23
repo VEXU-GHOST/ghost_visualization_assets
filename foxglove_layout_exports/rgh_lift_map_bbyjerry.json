@@ -1,0 +1,198 @@
+{
+    "configById": {
+        "3D!495ebdz": {
+            "cameraState": {
+                "perspective": true,
+                "distance": 3.3216676797338356,
+                "phi": 48.21086403003507,
+                "thetaOffset": 9.540492477014825,
+                "targetOffset": [
+                    0.7939572871878421,
+                    1.11123574982516,
+                    -0.1876577033876931
+                ],
+                "target": [
+                    0,
+                    0,
+                    0
+                ],
+                "targetOrientation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "fovy": 45,
+                "near": 0.001,
+                "far": 5000
+            },
+            "followMode": "follow-none",
+            "scene": {
+                "enableStats": false,
+                "meshUpAxis": "z_up",
+                "transforms": {
+                    "showLabel": false
+                },
+                "syncCamera": false,
+                "ignoreColladaUpAxis": false
+            },
+            "transforms": {
+                "frame:map": {
+                    "visible": true
+                },
+                "frame:camera_link": {
+                    "visible": true
+                },
+                "frame:imu_link": {
+                    "visible": true
+                },
+                "frame:lidar_link": {
+                    "visible": true
+                },
+                "frame:base_link": {
+                    "visible": true
+                },
+                "frame:odom": {
+                    "visible": true
+                }
+            },
+            "topics": {
+                "/scan": {
+                    "visible": false,
+                    "colorField": "intensity",
+                    "colorMode": "colormap",
+                    "colorMap": "turbo"
+                },
+                "/viz/imu_accel": {
+                    "visible": false
+                },
+                "/viz/imu_accel_filtered": {
+                    "visible": false
+                },
+                "/viz/imu_gyro_filtered": {
+                    "visible": false
+                },
+                "/map": {
+                    "visible": false
+                },
+                "/map_viz": {
+                    "visible": true
+                },
+                "/move_base_simple/goal": {
+                    "visible": false
+                },
+                "/viz/imu_gyro": {
+                    "visible": false
+                },
+                "/set_pose": {
+                    "visible": false
+                },
+                "/set_pf_pose": {
+                    "visible": false
+                },
+                "/estimation_debug": {
+                    "visible": true,
+                    "color": "#f508eaff",
+                    "showOutlines": true
+                },
+                "/estimation/pose": {
+                    "visible": false
+                },
+                "/visualization/lift_tf": {
+                    "visible": true
+                }
+            },
+            "layers": {
+                "grid": {
+                    "visible": true,
+                    "drawBehind": false,
+                    "instanceId": "f234a939-df99-4d11-971c-0c68d7daa4c5",
+                    "layerId": "foxglove.Grid",
+                    "size": 10,
+                    "divisions": 10,
+                    "lineWidth": 1,
+                    "color": "#248eff",
+                    "position": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation": [
+                        0,
+                        0,
+                        0
+                    ]
+                },
+                "9610fd25-f739-401d-a734-44ce43ece1d7": {
+                    "controlMode": "transforms",
+                    "jointStatesTopic": "/joint_states",
+                    "displayMode": "auto",
+                    "fallbackColor": "#ffffff",
+                    "showAxis": false,
+                    "axisScale": 1,
+                    "showOutlines": true,
+                    "opacity": 1,
+                    "visible": true,
+                    "instanceId": "9610fd25-f739-401d-a734-44ce43ece1d7",
+                    "layerId": "foxglove.Urdf",
+                    "label": "Baby Jerry + animated lift",
+                    "sourceType": "filePath",
+                    "url": "",
+                    "filePath": "/home/giovonnie/Documents/Codex/2026-11-27/hi/outputs/baby_jerry_lift_preview.urdf",
+                    "parameter": "",
+                    "topic": "",
+                    "framePrefix": "",
+                    "order": 1
+                },
+                "f1c62c29-b503-4e9c-bb12-4b34910310ad": {
+                    "controlMode": "transforms",
+                    "jointStatesTopic": "",
+                    "displayMode": "auto",
+                    "fallbackColor": "#ffffff",
+                    "showAxis": false,
+                    "axisScale": 1,
+                    "showOutlines": true,
+                    "opacity": 1,
+                    "visible": true,
+                    "instanceId": "f1c62c29-b503-4e9c-bb12-4b34910310ad",
+                    "layerId": "foxglove.Urdf",
+                    "label": "URDF",
+                    "sourceType": "filePath",
+                    "url": "",
+                    "filePath": "/home/giovonnie/ghost_visualization_assets/field_assembly/urdf/field_assembly.urdf",
+                    "parameter": "",
+                    "topic": "",
+                    "framePrefix": "",
+                    "order": 2
+                }
+            },
+            "publish": {
+                "type": "point",
+                "poseTopic": "/move_base_simple/goal",
+                "pointTopic": "/clicked_point",
+                "poseEstimateTopic": "/initialpose",
+                "poseEstimateXDeviation": 0.5,
+                "poseEstimateYDeviation": 0.5,
+                "poseEstimateThetaDeviation": 0.26179939
+            },
+            "synchronize": false,
+            "imageMode": {},
+            "followTf": "map",
+            "fixedFrame": "map"
+        }
+    },
+    "globalVariables": {
+        "lift_zero_deg": 132.0,
+        "lift_meters_per_degree": 0.0003
+    },
+    "userNodes": {
+        "d8072f56-28a6-4cfe-85ee-09f7a782659d": {
+            "name": "Lift motor to URDF motion",
+            "sourceCode": "import type { Input, Message } from \"./types.ts\";\n\n// Saved with the Foxglove layout; runs on the original recording during playback.\nexport const inputs = [\"/v5/sensor_update\"];\nexport const output = \"/visualization/lift_tf\";\n\ntype GlobalVariables = {\n  lift_zero_deg?: number;\n  lift_meters_per_degree?: number;\n};\n\nexport default function script(\n  event: Input<\"/v5/sensor_update\">,\n  globalVars: GlobalVariables,\n): Message<\"tf2_msgs/msg/TFMessage\"> | undefined {\n  const motor = event.message.motors.find(\n    (motor) => motor.device_header.name === \"lift1_motor\",\n  );\n  if (motor === undefined || !Number.isFinite(motor.curr_position)) {\n    return;\n  }\n  // Provisional calibration for the inspected Clyde recording.\n  const zero = Number(globalVars.lift_zero_deg ?? 132.0);\n  const scale = Number(globalVars.lift_meters_per_degree ?? 0.0003);\n  if (!Number.isFinite(zero) || !Number.isFinite(scale) || scale <= 0) {\n    return;\n  }\n  const height = Math.min(0.60, Math.max(0, (motor.curr_position - zero) * scale));\n  const stamp = event.message.header.stamp;\n  return {\n    transforms: [\n      {\n        header: { stamp, frame_id: \"base_link\" },\n        child_frame_id: \"lift_rails\",\n        transform: {\n          translation: { x: 0, y: 0, z: 0 },\n          rotation: { x: 0, y: 0, z: 0, w: 1 },\n        },\n      },\n      {\n        header: { stamp, frame_id: \"lift_rails\" },\n        child_frame_id: \"lift_carriage\",\n        transform: {\n          // The URDF's carriage joint starts 0.10 m above its parent frame.\n          translation: { x: 0, y: 0, z: 0.10 + height },\n          rotation: { x: 0, y: 0, z: 0, w: 1 },\n        },\n      },\n    ],\n  };\n}\n"
+        }
+    },
+    "playbackConfig": {
+        "speed": 1
+    },
+    "layout": "3D!495ebdz"
+}

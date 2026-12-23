@@ -593,4 +593,41 @@
         <parent link="1_part_mini_frame" />
         <child link="high_strength_shaft_adapter___8_round_bore__1_2_long__276_8034_" />
     </joint>
+    <!-- Rough lift visualization. Geometry and rotation-to-height scale are provisional.
+         The telemetry launcher drives lift_slide from lift1_motor's encoder. -->
+    <link name="lift_rails">
+        <visual>
+            <origin xyz="0 -0.12 0.38" />
+            <geometry><box size="0.035 0.035 0.65" /></geometry>
+            <material name="lift_rail_gray"><color rgba="0.55 0.60 0.65 1" /></material>
+        </visual>
+        <visual>
+            <origin xyz="0 0.12 0.38" />
+            <geometry><box size="0.035 0.035 0.65" /></geometry>
+            <material name="lift_rail_gray" />
+        </visual>
+    </link>
+    <joint name="base_to_lift_rails" type="fixed">
+        <parent link="base_link" />
+        <child link="lift_rails" />
+        <origin xyz="0 0 0" />
+    </joint>
+    <link name="lift_carriage">
+        <visual>
+            <geometry><box size="0.24 0.30 0.055" /></geometry>
+            <material name="lift_orange"><color rgba="1 0.45 0.05 1" /></material>
+        </visual>
+        <visual>
+            <origin xyz="-0.10 0 0.10" />
+            <geometry><box size="0.035 0.30 0.20" /></geometry>
+            <material name="lift_orange" />
+        </visual>
+    </link>
+    <joint name="lift_slide" type="prismatic">
+        <parent link="lift_rails" />
+        <child link="lift_carriage" />
+        <origin xyz="0 0 0.10" />
+        <axis xyz="0 0 1" />
+        <limit lower="0" upper="0.60" effort="1" velocity="2" />
+    </joint>
 </robot>
