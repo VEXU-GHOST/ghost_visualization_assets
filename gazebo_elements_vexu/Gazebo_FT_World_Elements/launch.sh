@@ -15,11 +15,33 @@ done
 export IGN_GAZEBO_RESOURCE_PATH="$preview_root:$preview_root/models${IGN_GAZEBO_RESOURCE_PATH:+:$IGN_GAZEBO_RESOURCE_PATH}"
 echo "Opening colored field preview with source AprilTag artwork. Detailed meshes may take time to load."
 echo "This preview has no collision geometry or calibrated sensor behavior yet."
-# NVIDIA render offload applies only to this Gazebo process and its children.
-export __NV_PRIME_RENDER_OFFLOAD=1
-export __GLX_VENDOR_LIBRARY_NAME=nvidia
+# Select NVIDIA, WSLg, or macOS Docker (CPU rendering) for the current display.
+gazebo_render_mode="${GAZEBO_RENDER_MODE:-nvidia}"
+case "$gazebo_render_mode" in
+    nvidia)
+        unset LIBGL_ALWAYS_SOFTWARE
+        export __NV_PRIME_RENDER_OFFLOAD=1
+        export __GLX_VENDOR_LIBRARY_NAME=nvidia
+        ;;
+    wslg)
+        unset LIBGL_ALWAYS_SOFTWARE
+        unset __NV_PRIME_RENDER_OFFLOAD
+        unset __GLX_VENDOR_LIBRARY_NAME
+        ;;
+    macos)
+        gazebo_render_mode=macos
+        unset __NV_PRIME_RENDER_OFFLOAD
+        unset __GLX_VENDOR_LIBRARY_NAME
+        export LIBGL_ALWAYS_SOFTWARE=1
+        ;;
+    *)
+        echo "GAZEBO_RENDER_MODE must be nvidia, wslg, or macos." >&2
+        exit 1
+        ;;
+esac
 # Fortress uses GLX; use XWayland when the desktop session is Wayland.
 unset WAYLAND_DISPLAY
-echo "Requesting NVIDIA rendering for this Gazebo launch."
+export QT_QPA_PLATFORM=xcb
+echo "Rendering mode: $gazebo_render_mode"
 export IGN_PARTITION=ghost_override_field_preview
 exec ign gazebo -v 3 --gui-config "$preview_root/gui.config" "$preview_root/worlds/override_field.sdf"

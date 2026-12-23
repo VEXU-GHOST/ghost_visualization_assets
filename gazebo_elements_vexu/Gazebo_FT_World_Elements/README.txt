@@ -1,7 +1,13 @@
 software enviornment by GAZEBO FORTRESS FIELD
 
-Start from a desktop terminal at the repository root:
+Start from a desktop terminal at the repository root (~/ghost_visualization_assets$) for ubuntu 22.04:
   bash gazebo_elements_vexu/Gazebo_FT_World_Elements/launch.sh
+
+for WSL (Docker Setup):
+  GAZEBO_RENDER_MODE=wslg bash gazebo_elements_vexu/Gazebo_FT_World_Elements/launch.sh
+
+for Macos Linux (Docker Setup):
+  GAZEBO_RENDER_MODE=macos bash gazebo_elements_vexu/Gazebo_FT_World_Elements/launch.sh
 
 You can also run launch.sh by its full path from any working directory.
 The launcher finds its own folder and adds it and its models directory to
