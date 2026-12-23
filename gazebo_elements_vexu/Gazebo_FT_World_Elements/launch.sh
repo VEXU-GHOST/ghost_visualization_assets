@@ -11,6 +11,8 @@ for material in {1..15}; do
         exit 1
     fi
 done
+# Locate the bundled models and meshes wherever this folder is checked out.
+export IGN_GAZEBO_RESOURCE_PATH="$preview_root:$preview_root/models${IGN_GAZEBO_RESOURCE_PATH:+:$IGN_GAZEBO_RESOURCE_PATH}"
 echo "Opening colored field preview with source AprilTag artwork. Detailed meshes may take time to load."
 echo "This preview has no collision geometry or calibrated sensor behavior yet."
 # NVIDIA render offload applies only to this Gazebo process and its children.
