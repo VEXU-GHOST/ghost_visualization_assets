@@ -7,7 +7,7 @@
         <cast_shadows>false</cast_shadows>
         <geometry>
           <mesh>
-            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_1.stl</uri>
+            <uri>meshes/colored/material_1.stl</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -21,7 +21,7 @@
         <cast_shadows>false</cast_shadows>
         <geometry>
           <mesh>
-            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_2.stl</uri>
+            <uri>meshes/colored/material_2.stl</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -35,7 +35,7 @@
         <cast_shadows>false</cast_shadows>
         <geometry>
           <mesh>
-            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_3.stl</uri>
+            <uri>meshes/colored/material_3.stl</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -49,7 +49,7 @@
         <cast_shadows>false</cast_shadows>
         <geometry>
           <mesh>
-            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_4.stl</uri>
+            <uri>meshes/colored/material_4.stl</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -63,7 +63,7 @@
         <cast_shadows>false</cast_shadows>
         <geometry>
           <mesh>
-            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_5.stl</uri>
+            <uri>meshes/colored/material_5.stl</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -77,7 +77,7 @@
         <cast_shadows>false</cast_shadows>
         <geometry>
           <mesh>
-            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_6.stl</uri>
+            <uri>meshes/colored/material_6.stl</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -91,7 +91,7 @@
         <cast_shadows>false</cast_shadows>
         <geometry>
           <mesh>
-            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_7.stl</uri>
+            <uri>meshes/colored/material_7.stl</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -105,7 +105,7 @@
         <cast_shadows>false</cast_shadows>
         <geometry>
           <mesh>
-            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_8.stl</uri>
+            <uri>meshes/colored/material_8.stl</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -120,7 +120,7 @@
         <transparency>0.88235300</transparency>
         <geometry>
           <mesh>
-            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_9.stl</uri>
+            <uri>meshes/colored/material_9.stl</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -134,7 +134,7 @@
         <cast_shadows>false</cast_shadows>
         <geometry>
           <mesh>
-            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_10.stl</uri>
+            <uri>meshes/colored/material_10.stl</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -148,7 +148,7 @@
         <cast_shadows>false</cast_shadows>
         <geometry>
           <mesh>
-            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_11.stl</uri>
+            <uri>meshes/colored/material_11.stl</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -162,7 +162,7 @@
         <cast_shadows>false</cast_shadows>
         <geometry>
           <mesh>
-            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_12.stl</uri>
+            <uri>meshes/colored/material_12.stl</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -176,7 +176,7 @@
         <cast_shadows>false</cast_shadows>
         <geometry>
           <mesh>
-            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_13.stl</uri>
+            <uri>meshes/colored/material_13.stl</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -190,7 +190,7 @@
         <cast_shadows>false</cast_shadows>
         <geometry>
           <mesh>
-            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_14.stl</uri>
+            <uri>meshes/colored/material_14.stl</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -204,7 +204,7 @@
         <cast_shadows>false</cast_shadows>
         <geometry>
           <mesh>
-            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_15.stl</uri>
+            <uri>meshes/colored/material_15.stl</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>

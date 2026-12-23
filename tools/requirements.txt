@@ -1,3 +1,0 @@
-numpy==2.2.6
-fast-simplification==0.2.0
-matplotlib==3.10.9
