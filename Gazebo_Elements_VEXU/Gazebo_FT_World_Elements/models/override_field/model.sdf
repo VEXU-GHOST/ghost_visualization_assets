@@ -1,0 +1,219 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <model name="override_field">
+    <static>true</static>
+    <link name="field_reference">
+      <visual name="field_material_1">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_1.stl</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.0000000 0.0000000 0.0000000 1</ambient>
+          <diffuse>0.0000000 0.0000000 0.0000000 1</diffuse>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+      <visual name="field_material_2">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_2.stl</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.0000000 0.5294000 0.8824000 1</ambient>
+          <diffuse>0.0000000 0.5294000 0.8824000 1</diffuse>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+      <visual name="field_material_3">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_3.stl</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.2000000 0.2078000 0.2118000 1</ambient>
+          <diffuse>0.2000000 0.2078000 0.2118000 1</diffuse>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+      <visual name="field_material_4">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_4.stl</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.3020000 0.3020000 0.3020000 1</ambient>
+          <diffuse>0.3020000 0.3020000 0.3020000 1</diffuse>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+      <visual name="field_material_5">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_5.stl</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.4980000 0.4980000 0.4980000 1</ambient>
+          <diffuse>0.4980000 0.4980000 0.4980000 1</diffuse>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+      <visual name="field_material_6">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_6.stl</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.5020000 0.5020000 0.5020000 1</ambient>
+          <diffuse>0.5020000 0.5020000 0.5020000 1</diffuse>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+      <visual name="field_material_7">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_7.stl</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.6000000 0.6000000 0.6000000 1</ambient>
+          <diffuse>0.6000000 0.6000000 0.6000000 1</diffuse>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+      <visual name="field_material_8">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_8.stl</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.6471000 0.6471000 0.6471000 1</ambient>
+          <diffuse>0.6471000 0.6471000 0.6471000 1</diffuse>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+      <visual name="field_material_9">
+        <cast_shadows>false</cast_shadows>
+        <transparency>0.88235300</transparency>
+        <geometry>
+          <mesh>
+            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_9.stl</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.7922000 0.8196000 0.9333000 1</ambient>
+          <diffuse>0.7922000 0.8196000 0.9333000 1</diffuse>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+      <visual name="field_material_10">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_10.stl</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.9020000 0.9020000 0.9020000 1</ambient>
+          <diffuse>0.9020000 0.9020000 0.9020000 1</diffuse>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+      <visual name="field_material_11">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_11.stl</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.9176000 0.9176000 0.9176000 1</ambient>
+          <diffuse>0.9176000 0.9176000 0.9176000 1</diffuse>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+      <visual name="field_material_12">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_12.stl</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.9451000 0.7333000 0.1725000 1</ambient>
+          <diffuse>0.9451000 0.7333000 0.1725000 1</diffuse>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+      <visual name="field_material_13">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_13.stl</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.9804000 0.7137000 0.0039220 1</ambient>
+          <diffuse>0.9804000 0.7137000 0.0039220 1</diffuse>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+      <visual name="field_material_14">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_14.stl</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.0000000 0.2353000 0.2941000 1</ambient>
+          <diffuse>1.0000000 0.2353000 0.2941000 1</diffuse>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+      <visual name="field_material_15">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>file:///home/giovonnie/Gazebo_Elements_VEXU/Gazebo_FT_World_Elements/meshes/colored/material_15.stl</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.0000000 1.0000000 1.0000000 1</ambient>
+          <diffuse>1.0000000 1.0000000 1.0000000 1</diffuse>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>
