@@ -12,9 +12,10 @@ for material in {1..15}; do
     fi
 done
 # Locate the bundled models and meshes wherever this folder is checked out.
-export IGN_GAZEBO_RESOURCE_PATH="$preview_root:$preview_root/models${IGN_GAZEBO_RESOURCE_PATH:+:$IGN_GAZEBO_RESOURCE_PATH}"
-echo "Opening colored field preview with source AprilTag artwork. Detailed meshes may take time to load."
-echo "This preview has no collision geometry or calibrated sensor behavior yet."
+robot_models_root="$(cd -- "$preview_root/../Gazebo_FT_Robots_Elements/models" && pwd)"
+export IGN_GAZEBO_RESOURCE_PATH="$preview_root:$preview_root/models:$robot_models_root${IGN_GAZEBO_RESOURCE_PATH:+:$IGN_GAZEBO_RESOURCE_PATH}"
+echo "Opening the field with floor/perimeter collisions and the basic rectangle robot. Detailed meshes may take time to load."
+echo "Robot parameters are provisional; traction and sensor behavior are not calibrated."
 # Select NVIDIA, WSLg, or macOS Docker (CPU rendering) for the current display.
 gazebo_render_mode="${GAZEBO_RENDER_MODE:-nvidia}"
 case "$gazebo_render_mode" in
@@ -44,4 +45,7 @@ unset WAYLAND_DISPLAY
 export QT_QPA_PLATFORM=xcb
 echo "Rendering mode: $gazebo_render_mode"
 export IGN_PARTITION=ghost_override_field_preview
+# Keep the close distance available without activating Follow at startup.
+echo "Click Follow in Gazebo for a view 0.8 m behind and 0.5 m above the target."
+bash "$preview_root/set_follow_distance.sh" "$$" &
 exec ign gazebo -v 3 --gui-config "$preview_root/gui.config" "$preview_root/worlds/override_field.sdf"
