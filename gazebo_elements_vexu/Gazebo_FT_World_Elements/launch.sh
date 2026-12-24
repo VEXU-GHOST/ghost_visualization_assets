@@ -45,4 +45,7 @@ unset WAYLAND_DISPLAY
 export QT_QPA_PLATFORM=xcb
 echo "Rendering mode: $gazebo_render_mode"
 export IGN_PARTITION=ghost_override_field_preview
+# Keep the close distance available without activating Follow at startup.
+echo "Click Follow in Gazebo for a view 0.8 m behind and 0.5 m above the target."
+bash "$preview_root/set_follow_distance.sh" "$$" &
 exec ign gazebo -v 3 --gui-config "$preview_root/gui.config" "$preview_root/worlds/override_field.sdf"
