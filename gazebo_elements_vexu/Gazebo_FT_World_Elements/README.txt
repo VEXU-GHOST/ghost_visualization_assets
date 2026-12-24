@@ -34,3 +34,5 @@ Original CAD exports remain in the separate CAD_Models folder.(this on gio compu
 
 As of 12/24/2026:
 Added collsions to the perimeter (walls) and floor in which an object that can collide with them won't be able to clip through them. 
+
+With help of Chatgpt added a basic robot that helps test collisions and other needed stuff.
