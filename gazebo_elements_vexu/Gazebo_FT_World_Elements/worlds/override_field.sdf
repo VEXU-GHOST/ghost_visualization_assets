@@ -21,8 +21,14 @@
       <diffuse>0.8 0.8 0.8 1</diffuse>
       <direction>-0.5 -0.3 -1</direction>
     </light>
+    <!-- This is where the override field is rendered (where the meshes and stuff comes from) -->
     <include>
       <uri>model://override_field</uri>
+      <pose>0 0 0 0 0 0</pose>
+    </include>
+    <!-- This is where the physics is configured in the overall field  -->
+    <include>
+      <uri>model://field_collisions</uri>
       <pose>0 0 0 0 0 0</pose>
     </include>
   </world>

@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="field_collisions">
+    <static>true</static>
+    <link name="field_collision">
+      <!-- Dimensions and placement follow the exported Foam Floor and Field Wall
+           geometry, in meters. The floor's upper surface is at Z = 0. -->
+      <collision name="floor">
+        <pose>0 0 -0.00635 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>3.56642 3.56642 0.0127</size>
+          </box>
+        </geometry>
+      </collision>
+
+      <!-- North/south walls span the outer width. East/west walls fit between
+           them so the corner boxes meet without overlapping volumes.
+           Wall bottoms are at Z = -0.0127; tops are at Z = 0.293116. -->
+      <collision name="wall_north">
+        <pose>0 1.80861 0.140208 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>3.66802 0.0508 0.305816</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="wall_south">
+        <pose>0 -1.80861 0.140208 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>3.66802 0.0508 0.305816</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="wall_east">
+        <pose>1.80861 0 0.140208 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0508 3.56642 0.305816</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="wall_west">
+        <pose>-1.80861 0 0.140208 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.0508 3.56642 0.305816</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>
